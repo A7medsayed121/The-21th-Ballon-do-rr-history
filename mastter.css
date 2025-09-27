@@ -1,0 +1,429 @@
+/* البدايه */
+* {
+    box-sizing: border-box;
+    margin: 0;
+padding: 0;
+
+}
+/* الانيميشن */
+.load {
+    display: flex;
+    justify-content: center;
+    margin: 50px auto;
+}
+.load div {
+    width: 20px;
+    height: 20px;
+    background-color: #008688;
+    border-radius: 50%;
+    margin: 0 5px;
+    animation-name: up-and-down;
+    animation-duration: 0.9s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.load.two {
+    animation-delay: 0.3s;
+}
+.load.three {
+    animation-delay: 0.6s;
+}
+@keyframes up-and-down {
+    to {
+        opacity: 0.2;
+        transform: translateY(-30px);
+    }
+}
+/* الريسيه */
+/* بيمنع سكرول  */
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden; /* ✅ يمنع أي Scroll يمين */
+}
+
+@media (max-width: 768px) {
+  .ballon-list {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .card-content h1 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .card-content h6, .card-content p {
+    font-size: 14px;
+    text-align: center;
+    width: 100%;
+  }
+}
+.card{
+    max-width: 90%;
+}
+
+header {
+     width: 100%; /* كان 165vh */
+    background: #3a4249bf;
+    color: #fff;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+.start img {
+    display: block;
+}
+.ballonh1 {
+    margin-top: 40px;
+    font-family: 'FontAwesome';
+    font-style: normal;
+    color: rgb(141, 126, 54);
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+nav a {
+    color: #ffffff;
+}
+header nav {
+    text-align: left;
+    word-spacing: 20px;
+    border-bottom: none;
+    padding-left: 10px;
+    font-family: fantasy;
+
+}
+header {
+    width: 165vh;
+    background: #3a4249bf;
+    color: #fff;
+    padding: 10px;
+    position: sticky;
+    top: 0
+}
+/* تنسيق الموضوع */
+body {
+    background-color: #fff;
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    transition: font-size 0.2, color 0.3;
+}
+body.dark-mode {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+body.dark-mode header {
+    background-color: #1e1e1e;
+    border-bottom: 1px solid #444;
+}
+body.large {
+    font-size: 1.5rem;
+}
+body.x_large {
+    font-size: 1.9rem;
+}
+/* براجراف */
+p {
+    font-style: italic;
+    font-weight: 700;
+    text-align: center;
+    font-size: large;
+    letter-spacing: 1.5px;
+}
+/* color link   */
+a {
+    color: red;
+}
+/* قائمه الاعيبه */
+ul li {
+    position: relative;
+}
+ul li::before {
+    content: "";
+    width: 0;
+    height: 0;
+    position: absolute;
+    left: -40px;
+    top: 50%;
+    margin-top: -12px;
+    border-width: 6px;
+    border-style: solid;
+    border-color: transparent #008688 transparent transparent;
+}
+li {
+    font-size: large;
+}
+/* خط3  */
+h3 {
+    font-weight: 600;
+    font-style: oblique;
+    text-align: center;
+    text-decoration: solid;
+    word-spacing: 1.5px;
+}
+/* خط 6 */
+h6 {
+    font-size: large;
+    width: 520px;
+    font-style: italic;
+    word-spacing: 1.7px;
+}
+/* زرار */
+button {
+    background: linear-gradient(135deg, #4a90e2, #357abd);
+    color: white;
+    border: none;
+    padding: 10px, 18px;
+    margin: 5px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+button:hover {
+    background: linear-gradient(135deg, #6d0653, #6e1192);
+    transform: scale(1.05);
+}
+button:active {
+    transform: scale(0.95);
+}
+/* الشكل النهائي للزرار */
+button:hover {
+    background: #600098;
+    transition-duration: 2s;
+    transform: rotateY(45deg);
+}
+/* تصويت */
+.voted * {
+    margin: 20px;
+    display: flex;
+    align-content: center;
+}
+/*  ومواقع التواصل اخر الصفحه */
+footer {
+   background: #3a4249;
+  color: #fff;
+  display: block;
+  text-align: center;
+  padding: 20px 10px; /* padding أحسن من margin-top كبير */
+  margin-top: 50px;   /* خلي المسافة بين المحتوى والفوتر صغيرة */
+  font-family: Arial, Helvetica, sans-serif;
+  width: 100%;
+}
+footer p {
+    margin: 5px 0;
+    letter-spacing: 0.3px;
+    text-align: right;
+    font-style: normal;
+    color: rgb(0 0 0 / 48%);
+    font-size: x-small;
+    font-family: serif;
+}
+footer .sociall a {
+    display: inline;
+    text-align: center;
+    padding-top: 60px;
+}
+.footer .sociall a:hover {
+     transform: scale(1.2);
+  color: #ffd700; /* لون دهبي */
+  transition: 0.3s;
+}
+.footer .rightss p{
+    color: #fff;
+    font-size: small;
+    font-family: 'FontAwesome';
+    font-style: normal;
+    font-weight: 100;
+    text-align: center;
+    padding-top: 20px;
+}
+.sociall {
+    background:#3a4249;
+    height: 100px;
+    word-spacing: 30px;
+    padding-top: 30px
+}
+.endfoot {
+    font-size: 6px;
+    font-family: 'FontAwesome';
+    font-style: normal;
+    font-weight: 100;
+    color: currentColor;
+    text-align: center;
+}
+/* اللينك */
+a {
+    text-decoration: none;
+    color: #000;
+}
+a:hover {
+    color: crimson;
+    text-decoration: solid;
+}
+/*   ديسك توب  كروت */
+    .cards-container {
+  display: flex;
+    flex-wrap: wrap; /* يخليهم يكسروا لسطر جديد لو الشاشة صغيرة */
+    justify-content: center; /* يوسّط الكروت في النص */
+    gap: 20px;
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.card {
+ flex: 1 1 300px; /* أقل عرض 300px، ويكبر لو فيه مساحة */
+    max-width: 350px;
+    background:white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    text-align: center;
+}
+.card-img img {
+ width: 100%;
+  height: auto;
+  display: block;
+}
+.card-content {
+    padding: 20px; 
+}
+.cards-container h1 {
+    font-family: 'FontAwesome';
+    padding-left: 20px
+}
+.cards-container h6 {
+     font-size: 0.9rem;
+    max-width: 100%; /* ✅ خليها ما تطلعش برا الكارت */
+    font-style: normal;
+    word-spacing: 1.7px;
+    padding: 0 10px;
+    font-family: system-ui;
+    font-weight: 600;
+    text-align: left; /* أو center لو عايزها تتوسّط */
+
+}
+.cards-container p {
+    font-size: 0.6rem; /* حجم مناسب للنص */
+    max-width: 100%; /* ✅ خليها ما تطلعش برا الكارت */
+    font-style: italic;
+    word-spacing: 1.5px;
+    letter-spacing: 1px;
+    padding: 10px 15px; /* padding داخلي عشان النص ما يلزقش في الحواف */
+    text-align: left; /* أو center لو عايزها تتوسّط */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    color: #5e5e5e;
+}
+
+
+/* موبايل */
+@media (max-width: 768px) {
+  .cards-container {
+    gap: 15px;
+    padding: 10px;
+  }
+
+  .card {
+    flex: 1 1 100%; /* الكارت ياخد العرض كله */
+    max-width: 100%;
+  }
+
+  .card-content {
+    padding: 15px;
+  }
+
+  .cards-container h6 {
+    font-size: 0.85rem; /* حجم أصغر شوي للموبايل */
+    text-align: center;
+    padding: 0 5px;
+  }
+
+  .cards-container p {
+    font-size: 0.7rem; /* أصغر شوي عشان يناسب شاشة الموبايل */
+    text-align: center; /* نخلي النص في النص للموبايل أحسن */
+    letter-spacing: 1px;
+    padding: 5px 10px; /* نقلل الـ padding */
+  }
+}
+/* موبايل صغير */   
+@media (max-width: 480px) {
+  .cards-container {
+    gap: 8px; /* نقلل المسافة بين الكروت عشان يكون في مساحة */
+    padding: 8px;
+  }
+
+  .card {
+    flex: 1 1 calc(33.33% - 8px); /* كل كارت ياخد ثلث الصف */
+    max-width: calc(33.33% - 8px);
+  }
+
+  .card-content {
+    padding: 10px; /* نقلل البادينج شوية عشان الكارت ميبقاش ضيق */
+  }
+
+  .cards-container h6 {
+    font-size: 0.7rem;
+  }
+
+  .cards-container p {
+    font-size: 0.6rem;
+    text-align: center;
+    padding: 3px;
+  }
+}
+
+/* موبايل صغير جدا */
+/* موبايل أصغر من 360px - كروت صغيرة جداً */
+@media (max-width: 360px) {
+  .cards-container {
+    gap: 3px; /* نقلل المسافة بين الكروت بزيادة */
+    padding: 3px;
+  }
+
+  .card {
+    flex: 1 1 calc(33.33% - 3px); /* ٣ كروت جنب بعض */
+    max-width: calc(33.33% - 3px);
+    border-radius: 6px; /* كروت بزوايا أصغر */
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08); /* ظل خفيف جداً */
+  }
+
+  .card-img img {
+    height: 60px; /* نصغّر الصور أكتر */
+    object-fit: cover;
+  }
+
+  .card-content {
+    padding: 4px; /* padding صغير جداً */
+  }
+
+  .cards-container h6 {
+    font-size: 0.55rem; /* خط أصغر */
+    line-height: 1.1;
+    margin: 2px 0;
+  }
+
+  .cards-container p {
+    font-size: 0.45rem; /* خط صغير جداً */
+    line-height: 1.1;
+    text-align: center;
+    margin: 2px 0;
+  }
+}
+
+
+
+
+
+
+
+
+
